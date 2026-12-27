@@ -1,0 +1,2 @@
+# Python 3.11+. Local demo and unit tests only use the standard library.
+# For the optional Meko Cloud adapter, use requirements-meko.txt.
